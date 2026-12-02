@@ -1,0 +1,113 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 264" width="880" height="264" role="img" aria-label="Concert Suite — Whimsical Conductor Go Gopher FIFO Waiting Room Proxy">
+  <defs>
+    <linearGradient id="conBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0B2545"/>
+      <stop offset="55%" stop-color="#133C55"/>
+      <stop offset="100%" stop-color="#1E1B4B"/>
+    </linearGradient>
+    <linearGradient id="conGopher" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#76E4F7"/>
+      <stop offset="100%" stop-color="#00ADD8"/>
+    </linearGradient>
+    <clipPath id="conClip"><rect width="880" height="264" rx="22"/></clipPath>
+  </defs>
+
+  <g clip-path="url(#conClip)">
+    <rect width="880" height="264" fill="url(#conBg)"/>
+    <!-- Stage Spotlight -->
+    <polygon points="160,0 50,264 290,264" fill="#38BDF8" opacity="0.08"/>
+
+    <!-- Floating Musical Notes -->
+    <g fill="#FDE047" opacity="0.85">
+      <circle cx="52" cy="64" r="6"/><rect x="56" y="42" width="3" height="22"/><rect x="56" y="42" width="12" height="4"/>
+      <circle cx="272" cy="54" r="5.5"/><rect x="276" y="34" width="3" height="20"/>
+      <circle cx="290" cy="48" r="5.5"/><rect x="294" y="28" width="3" height="20"/>
+      <polygon points="276,34 297,28 297,33 276,39"/>
+    </g>
+
+    <!-- FIFO Ticket Queue Badges on Left -->
+    <g transform="translate(24, 114)" font-family="'SF Mono', monospace" font-size="10" font-weight="700">
+      <rect x="0" y="0" width="54" height="24" rx="5" fill="#FDE047" stroke="#0B192C" stroke-width="2"/>
+      <text x="27" y="16" text-anchor="middle" fill="#0B192C">#001</text>
+      <rect x="6" y="30" width="54" height="24" rx="5" fill="#67E8F9" stroke="#0B192C" stroke-width="2"/>
+      <text x="33" y="46" text-anchor="middle" fill="#0B192C">#002</text>
+      <rect x="12" y="60" width="54" height="24" rx="5" fill="#F472B6" stroke="#0B192C" stroke-width="2"/>
+      <text x="39" y="76" text-anchor="middle" fill="#0B192C">#003</text>
+    </g>
+
+    <!-- Whimsical Conductor Gopher -->
+    <g transform="translate(106, 36)">
+      <!-- Ears -->
+      <circle cx="34" cy="48" r="13" fill="#00ADD8" stroke="#0B192C" stroke-width="3"/>
+      <circle cx="106" cy="48" r="13" fill="#00ADD8" stroke="#0B192C" stroke-width="3"/>
+      <!-- Body -->
+      <path d="M 24 166 C 20 96 28 42 70 42 C 112 42 120 96 116 166 C 114 184 96 192 70 192 C 44 192 26 184 24 166 Z" fill="url(#conGopher)" stroke="#0B192C" stroke-width="3.5"/>
+      <!-- Tuxedo Lapels & Red Bowtie -->
+      <polygon points="34,132 70,152 106,132 114,186 26,186" fill="#0F172A" stroke="#0B192C" stroke-width="2.5"/>
+      <polygon points="56,136 70,158 84,136" fill="#FFFFFF"/>
+      <polygon points="56,134 70,141 56,148" fill="#F43F5E" stroke="#0B192C" stroke-width="2"/>
+      <polygon points="84,134 70,141 84,148" fill="#F43F5E" stroke="#0B192C" stroke-width="2"/>
+      <circle cx="70" cy="141" r="4" fill="#FB7185" stroke="#0B192C" stroke-width="1.8"/>
+      <!-- Tiny Top Hat -->
+      <rect x="44" y="6" width="52" height="32" rx="5" fill="#1E293B" stroke="#0B192C" stroke-width="2.8"/>
+      <rect x="44" y="28" width="52" height="7" fill="#F43F5E"/>
+      <rect x="30" y="34" width="80" height="9" rx="4.5" fill="#1E293B" stroke="#0B192C" stroke-width="2.8"/>
+      <!-- Eyes -->
+      <circle cx="52" cy="82" r="16" fill="#FFFFFF" stroke="#0B192C" stroke-width="2.8"/>
+      <circle cx="88" cy="82" r="16" fill="#FFFFFF" stroke="#0B192C" stroke-width="2.8"/>
+      <circle cx="57" cy="80" r="6.5" fill="#0B192C"/>
+      <circle cx="84" cy="83" r="6.5" fill="#0B192C"/>
+      <circle cx="59" cy="77" r="2.2" fill="#FFFFFF"/>
+      <circle cx="86" cy="80" r="2.2" fill="#FFFFFF"/>
+      <!-- Snout + Buck Teeth -->
+      <ellipse cx="70" cy="105" rx="16" ry="10.5" fill="#F4D3B3" stroke="#0B192C" stroke-width="2.5"/>
+      <ellipse cx="70" cy="100" rx="7" ry="4.5" fill="#0B192C"/>
+      <rect x="61" y="113" width="8.5" height="10" rx="2.5" fill="#FFF" stroke="#0B192C" stroke-width="2.2"/>
+      <rect x="71" y="113" width="8.5" height="10" rx="2.5" fill="#FFF" stroke="#0B192C" stroke-width="2.2"/>
+      <!-- Conductor Baton -->
+      <line x1="118" y1="128" x2="178" y2="82" stroke="#F8FAFC" stroke-width="4" stroke-linecap="round"/>
+      <circle cx="178" cy="82" r="5" fill="#FDE047"/>
+    </g>
+
+    <!-- Velvet Rope at Bottom Left -->
+    <path d="M 18 228 Q 165 252 312 228" fill="none" stroke="#F43F5E" stroke-width="6" stroke-linecap="round"/>
+    <circle cx="22" cy="228" r="7" fill="#FDE047" stroke="#0B192C" stroke-width="2"/>
+    <circle cx="308" cy="228" r="7" fill="#FDE047" stroke="#0B192C" stroke-width="2"/>
+
+    <!-- ============ RIGHT CONTENT PANEL ============ -->
+    <g transform="translate(340, 28)">
+      <rect x="0" y="0" width="92" height="24" rx="12" fill="#00ADD8" fill-opacity="0.25" stroke="#67E8F9" stroke-width="1.2"/>
+      <text x="46" y="16" text-anchor="middle" font-family="'SF Mono', ui-monospace, monospace" font-size="11" font-weight="700" fill="#76E4F7">GO GOPHER</text>
+
+      <rect x="102" y="0" width="66" height="24" rx="12" fill="#F43F5E" fill-opacity="0.22" stroke="#FB7185" stroke-width="1.2"/>
+      <text x="135" y="16" text-anchor="middle" font-family="'SF Mono', ui-monospace, monospace" font-size="11" font-weight="700" fill="#FDA4AF">v1.0.0</text>
+
+      <rect x="178" y="0" width="96" height="24" rx="12" fill="#FFFFFF" fill-opacity="0.08" stroke="#FFFFFF" stroke-opacity="0.2"/>
+      <text x="226" y="16" text-anchor="middle" font-family="'SF Mono', ui-monospace, monospace" font-size="10.5" fill="#CBD5E1">Apache-2.0</text>
+
+      <text x="514" y="16" text-anchor="end" font-family="'SF Mono', ui-monospace, monospace" font-size="10.5" fill="#94A3B8">andreimerlescu/concert</text>
+
+      <text x="0" y="62" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="34" font-weight="800" fill="#FFFFFF" letter-spacing="-0.5">concert suite</text>
+      <text x="0" y="88" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13" fill="#CBD5E1">FIFO waiting-room reverse proxy + WordPress FastCGI + Enterprise mesh.</text>
+      <text x="0" y="106" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13" fill="#CBD5E1">One formula installs all 8 open-source binaries (with Homebrew aliases):</text>
+
+      <!-- All 8 Binaries Grid (2 rows of 4) -->
+      <g transform="translate(0, 120)" font-family="'SF Mono', ui-monospace, monospace" font-size="10" font-weight="600">
+        <rect x="0" y="0" width="84" height="22" rx="6" fill="#38BDF8" fill-opacity="0.22"/><text x="42" y="15" text-anchor="middle" fill="#BAE6FD">concert</text>
+        <rect x="92" y="0" width="92" height="22" rx="6" fill="#FDE047" fill-opacity="0.20"/><text x="138" y="15" text-anchor="middle" fill="#FEF08A">wpconcert</text>
+        <rect x="192" y="0" width="88" height="22" rx="6" fill="#F43F5E" fill-opacity="0.24"/><text x="236" y="15" text-anchor="middle" fill="#FDA4AF">econcert</text>
+        <rect x="288" y="0" width="98" height="22" rx="6" fill="#34D399" fill-opacity="0.20"/><text x="337" y="15" text-anchor="middle" fill="#A7F3D0">concert-kv</text>
+
+        <rect x="0" y="28" width="112" height="22" rx="6" fill="#A78BFA" fill-opacity="0.20"/><text x="56" y="43" text-anchor="middle" fill="#DDD6FE">concert-cache</text>
+        <rect x="120" y="28" width="132" height="22" rx="6" fill="#A78BFA" fill-opacity="0.20"/><text x="186" y="43" text-anchor="middle" fill="#DDD6FE">concert-watchdog</text>
+        <rect x="260" y="28" width="112" height="22" rx="6" fill="#38BDF8" fill-opacity="0.18"/><text x="316" y="43" text-anchor="middle" fill="#BAE6FD">bench-concert</text>
+        <rect x="380" y="28" width="116" height="22" rx="6" fill="#38BDF8" fill-opacity="0.18"/><text x="438" y="43" text-anchor="middle" fill="#BAE6FD">concert-client</text>
+      </g>
+
+      <rect x="0" y="184" width="514" height="34" rx="9" fill="#091220" stroke="#67E8F9" stroke-opacity="0.4" stroke-width="1.2"/>
+      <text x="14" y="206" font-family="'SF Mono', ui-monospace, Menlo, monospace" font-size="13" fill="#67E8F9">$ <tspan fill="#F8FAFC">brew install andreimerlescu/tap/concert</tspan></text>
+    </g>
+
+    <rect x="1" y="1" width="878" height="262" rx="21" fill="none" stroke="#67E8F9" stroke-opacity="0.32" stroke-width="2"/>
+  </g>
+</svg>

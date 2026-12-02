@@ -1,0 +1,162 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 280" width="960" height="280" role="img" aria-label="andreimerlescu/homebrew-tap by YAH SOFTWARE LLC — Whimsical Go Gophers and Strict Rust Crabs">
+  <defs>
+    <linearGradient id="bgSplit" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0C2D48"/>
+      <stop offset="48%" stop-color="#14213D"/>
+      <stop offset="52%" stop-color="#16141A"/>
+      <stop offset="100%" stop-color="#1E1312"/>
+    </linearGradient>
+    <linearGradient id="goGlow" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#5CE1E6" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#00ADD8" stop-opacity="0.0"/>
+    </linearGradient>
+    <linearGradient id="rustGlow" x1="100%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#E43717" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#CE422B" stop-opacity="0.0"/>
+    </linearGradient>
+    <linearGradient id="gopherBody" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#6AD7E5"/>
+      <stop offset="100%" stop-color="#00ADD8"/>
+    </linearGradient>
+    <linearGradient id="crabArmor" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#E8502C"/>
+      <stop offset="55%" stop-color="#C93B1F"/>
+      <stop offset="100%" stop-color="#8A2210"/>
+    </linearGradient>
+    <linearGradient id="beerGold" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFD166"/>
+      <stop offset="100%" stop-color="#F4A261"/>
+    </linearGradient>
+    <pattern id="rustGrid" width="20" height="20" patternUnits="userSpaceOnUse">
+      <path d="M 20 0 L 0 0 0 20" fill="none" stroke="#E8502C" stroke-opacity="0.10" stroke-width="1"/>
+    </pattern>
+    <clipPath id="cardClip">
+      <rect x="0" y="0" width="960" height="280" rx="20"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#cardClip)">
+    <!-- Base Split Canvas -->
+    <rect x="0" y="0" width="960" height="280" fill="url(#bgSplit)"/>
+    <!-- Left Whimsical Go Atmosphere -->
+    <circle cx="150" cy="110" r="170" fill="url(#goGlow)"/>
+    <circle cx="65" cy="52" r="4" fill="#FFD166" opacity="0.85"/>
+    <circle cx="225" cy="46" r="3" fill="#72EFDD" opacity="0.8"/>
+    <circle cx="268" cy="94" r="5" fill="#FF99C8" opacity="0.7"/>
+    <path d="M 48 220 Q 95 198 145 218 T 250 212" fill="none" stroke="#5CE1E6" stroke-width="2" stroke-dasharray="5 7" opacity="0.35"/>
+    <!-- Floating Whimsical Sparkle -->
+    <path d="M 218 68 L 222 77 L 231 81 L 222 85 L 218 94 L 214 85 L 205 81 L 214 77 Z" fill="#FFD166" opacity="0.9"/>
+
+    <!-- Right Strict Rust Blueprint Atmosphere -->
+    <rect x="500" y="0" width="460" height="280" fill="url(#rustGrid)"/>
+    <circle cx="815" cy="130" r="165" fill="url(#rustGlow)"/>
+    <!-- Strict Technical Corner Reticles -->
+    <path d="M 924 22 L 942 22 L 942 40 M 942 240 L 942 258 L 924 258" fill="none" stroke="#E8502C" stroke-width="2" opacity="0.75"/>
+    <line x1="690" y1="30" x2="914" y2="30" stroke="#E8502C" stroke-width="1" stroke-dasharray="4 4" opacity="0.4"/>
+    <text x="912" y="25" text-anchor="end" font-family="'SF Mono', ui-monospace, Menlo, monospace" font-size="9.5" fill="#E8502C" opacity="0.85" letter-spacing="1.5">RUST // STRICT SPEC</text>
+
+    <!-- Left Whimsical Go Tag -->
+    <rect x="24" y="18" width="166" height="22" rx="11" fill="#00ADD8" fill-opacity="0.22" stroke="#5CE1E6" stroke-width="1"/>
+    <text x="107" y="33" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="10" font-weight="700" fill="#8BF3FF" letter-spacing="0.8">GO // WHIMSICAL GOPHERS</text>
+
+    <!-- ============ LEFT MASCOT: WHIMSICAL GO GOPHER WITH HOMEBREW MUG ============ -->
+    <g transform="translate(54, 62)">
+      <!-- Ears -->
+      <circle cx="38" cy="40" r="15" fill="#00ADD8" stroke="#0B1F33" stroke-width="3"/>
+      <circle cx="38" cy="40" r="7" fill="#184E77"/>
+      <circle cx="114" cy="40" r="15" fill="#00ADD8" stroke="#0B1F33" stroke-width="3"/>
+      <circle cx="114" cy="40" r="7" fill="#184E77"/>
+      <!-- Plush Body -->
+      <path d="M 28 156 C 24 85 32 34 76 34 C 120 34 128 85 124 156 C 122 178 106 186 76 186 C 46 186 30 178 28 156 Z" fill="url(#gopherBody)" stroke="#0B1F33" stroke-width="3.5"/>
+      <!-- Soft Belly Highlight -->
+      <ellipse cx="76" cy="144" rx="30" ry="26" fill="#A6ECF7" opacity="0.35"/>
+      <!-- Googly Whimsical Eyes -->
+      <circle cx="56" cy="76" r="18" fill="#FFFFFF" stroke="#0B1F33" stroke-width="3"/>
+      <circle cx="96" cy="76" r="18" fill="#FFFFFF" stroke="#0B1F33" stroke-width="3"/>
+      <circle cx="62" cy="74" r="7.5" fill="#0B1F33"/>
+      <circle cx="91" cy="79" r="7.5" fill="#0B1F33"/>
+      <circle cx="65" cy="71" r="2.6" fill="#FFFFFF"/>
+      <circle cx="94" cy="76" r="2.6" fill="#FFFFFF"/>
+      <!-- Cheeks -->
+      <ellipse cx="38" cy="96" rx="7" ry="4.5" fill="#FF99C8" opacity="0.65"/>
+      <ellipse cx="114" cy="96" rx="7" ry="4.5" fill="#FF99C8" opacity="0.65"/>
+      <!-- Snout + Buck Teeth -->
+      <ellipse cx="76" cy="100" rx="18" ry="12" fill="#F4D3B3" stroke="#0B1F33" stroke-width="2.5"/>
+      <ellipse cx="76" cy="94" rx="8.5" ry="5.5" fill="#1F2937"/>
+      <rect x="66" y="109" width="9" height="12" rx="3" fill="#FFFFFF" stroke="#0B1F33" stroke-width="2.2"/>
+      <rect x="77" y="109" width="9" height="12" rx="3" fill="#FFFFFF" stroke="#0B1F33" stroke-width="2.2"/>
+      <!-- Paws -->
+      <ellipse cx="34" cy="134" rx="12" ry="9" transform="rotate(-20 34 134)" fill="#F4D3B3" stroke="#0B1F33" stroke-width="2.5"/>
+      <ellipse cx="122" cy="128" rx="12" ry="9" transform="rotate(18 122 128)" fill="#F4D3B3" stroke="#0B1F33" stroke-width="2.5"/>
+      <!-- Homebrew Pint Mug held by Gopher -->
+      <g transform="translate(124, 90)">
+        <path d="M 30 14 C 42 14 42 40 30 40" fill="none" stroke="#FFD166" stroke-width="5" stroke-linecap="round"/>
+        <rect x="0" y="6" width="32" height="44" rx="6" fill="url(#beerGold)" stroke="#0B1F33" stroke-width="2.8"/>
+        <line x1="9" y1="16" x2="9" y2="42" stroke="#FFF3B0" stroke-width="2.5" stroke-linecap="round" opacity="0.7"/>
+        <line x1="21" y1="16" x2="21" y2="42" stroke="#FFF3B0" stroke-width="2.5" stroke-linecap="round" opacity="0.7"/>
+        <!-- Foam -->
+        <circle cx="6" cy="5" r="8" fill="#FFFFFF" stroke="#0B1F33" stroke-width="2"/>
+        <circle cx="16" cy="2" r="9" fill="#FFFFFF" stroke="#0B1F33" stroke-width="2"/>
+        <circle cx="26" cy="5" r="8" fill="#FFFFFF" stroke="#0B1F33" stroke-width="2"/>
+        <rect x="2" y="4" width="28" height="8" fill="#FFFFFF"/>
+      </g>
+    </g>
+
+    <!-- ============ RIGHT MASCOT: STRICT ARMORED RUST CRAB ============ -->
+    <g transform="translate(724, 68)">
+      <!-- Rigid Mechanical Legs (Left & Right) -->
+      <g stroke="#0E1116" stroke-width="2.5" stroke-linejoin="miter" fill="#A62D16">
+        <polygon points="44,120 12,134 4,156 16,158 23,142 48,132"/>
+        <polygon points="48,134 18,154 12,174 24,175 30,160 54,145"/>
+        <polygon points="146,120 178,134 186,156 174,158 167,142 142,132"/>
+        <polygon points="142,134 172,154 178,174 166,175 160,160 136,145"/>
+      </g>
+      <!-- Left & Right Serrated Claws -->
+      <g stroke="#0E1116" stroke-width="3" stroke-linejoin="miter">
+        <!-- Left Claw -->
+        <polygon points="48,88 22,74 10,44 26,34 32,54 42,46 38,24 54,32 58,64 66,80" fill="url(#crabArmor)"/>
+        <!-- Right Claw -->
+        <polygon points="142,88 168,74 180,44 164,34 158,54 148,46 152,24 136,32 132,64 124,80" fill="url(#crabArmor)"/>
+      </g>
+      <!-- Faceted Octagonal Carapace -->
+      <polygon points="62,62 128,62 152,88 148,132 124,154 66,154 42,132 38,88" fill="url(#crabArmor)" stroke="#0E1116" stroke-width="3.5" stroke-linejoin="miter"/>
+      <!-- Armor Plate Seams -->
+      <polygon points="72,72 118,72 136,92 132,124 114,140 76,140 58,124 54,92" fill="none" stroke="#FF8A65" stroke-width="1.5" opacity="0.55"/>
+      <line x1="95" y1="72" x2="95" y2="140" stroke="#0E1116" stroke-width="2" opacity="0.6"/>
+      <!-- Strict Slit Visor Eyes -->
+      <rect x="64" y="88" width="24" height="10" fill="#0E1116"/>
+      <rect x="102" y="88" width="24" height="10" fill="#0E1116"/>
+      <rect x="68" y="91" width="16" height="4" fill="#FFAB40"/>
+      <rect x="106" y="91" width="16" height="4" fill="#FFAB40"/>
+      <!-- Precision Caliper Vent Grille -->
+      <line x1="74" y1="114" x2="116" y2="114" stroke="#0E1116" stroke-width="3"/>
+      <line x1="80" y1="122" x2="110" y2="122" stroke="#0E1116" stroke-width="2.5"/>
+    </g>
+
+    <!-- ============ CENTER BRANDING & TAP COMMAND ============ -->
+    <g transform="translate(480, 0)">
+      <!-- Publisher Pill -->
+      <rect x="-104" y="26" width="208" height="24" rx="12" fill="#FFFFFF" fill-opacity="0.08" stroke="#FFFFFF" stroke-opacity="0.22" stroke-width="1"/>
+      <text x="0" y="42" text-anchor="middle" font-family="'SF Mono', ui-monospace, Menlo, monospace" font-size="11" font-weight="700" fill="#E2E8F0" letter-spacing="2">YAH SOFTWARE LLC</text>
+
+      <!-- Main Title -->
+      <text x="0" y="102" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="36" font-weight="800" fill="#FFFFFF" letter-spacing="-0.6">homebrew-tap</text>
+      <text x="0" y="128" text-anchor="middle" font-family="'SF Mono', ui-monospace, Menlo, monospace" font-size="13.5" fill="#94A3B8">andreimerlescu/homebrew-tap</text>
+
+      <!-- Brew Tap Command Box -->
+      <rect x="-176" y="148" width="352" height="40" rx="10" fill="#090D16" stroke="#334155" stroke-width="1.5"/>
+      <text x="0" y="173" text-anchor="middle" font-family="'SF Mono', ui-monospace, Menlo, monospace" font-size="14" font-weight="600" fill="#5CE1E6">$ <tspan fill="#F8FAFC">brew tap andreimerlescu/tap</tspan></text>
+
+      <!-- Ecosystem Accounts Row -->
+      <text x="0" y="218" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12" fill="#CBD5E1">
+        <tspan fill="#72EFDD" font-weight="700">5 Go Suites</tspan> (12 binaries)  ·  <tspan fill="#FF8A65" font-weight="700">2 Rust Tools</tspan> (Cask + CLI)
+      </text>
+      <text x="0" y="246" text-anchor="middle" font-family="'SF Mono', ui-monospace, Menlo, monospace" font-size="11" fill="#94A3B8" letter-spacing="0.4">
+        github.com/andreimerlescu  ·  playandprosper  ·  yahsoftware
+      </text>
+    </g>
+
+    <!-- Outer Border -->
+    <rect x="1" y="1" width="958" height="278" rx="19" fill="none" stroke="#FFFFFF" stroke-opacity="0.14" stroke-width="2"/>
+  </g>
+</svg>

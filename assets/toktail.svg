@@ -1,0 +1,117 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 250" width="880" height="250" role="img" aria-label="Toktail — Strict Armored Rust Crab Local AI Token Telemetry Counter">
+  <defs>
+    <linearGradient id="tokBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0B0E13"/>
+      <stop offset="60%" stop-color="#141820"/>
+      <stop offset="100%" stop-color="#1E1311"/>
+    </linearGradient>
+    <linearGradient id="tokCrab" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#E8502C"/>
+      <stop offset="55%" stop-color="#C93B1F"/>
+      <stop offset="100%" stop-color="#7D1E0D"/>
+    </linearGradient>
+    <pattern id="tokGrid" width="16" height="16" patternUnits="userSpaceOnUse">
+      <path d="M 16 0 L 0 0 0 16" fill="none" stroke="#E8502C" stroke-opacity="0.11" stroke-width="1"/>
+    </pattern>
+    <clipPath id="tokClip"><rect width="880" height="250" rx="6"/></clipPath>
+  </defs>
+
+  <g clip-path="url(#tokClip)">
+    <rect width="880" height="250" fill="url(#tokBg)"/>
+    <rect width="880" height="250" fill="url(#tokGrid)"/>
+
+    <!-- Strict Industrial Corner Brackets -->
+    <path d="M 12 28 L 12 12 L 28 12 M 852 12 L 868 12 L 868 28 M 12 222 L 12 238 L 28 238 M 852 238 L 868 238 L 868 222" fill="none" stroke="#E8502C" stroke-width="2"/>
+    <line x1="322" y1="16" x2="322" y2="234" stroke="#E8502C" stroke-opacity="0.35" stroke-width="1.2" stroke-dasharray="4 4"/>
+
+    <!-- Background Telemetry Histogram Bars (Left Panel) -->
+    <g transform="translate(26, 174)" opacity="0.45">
+      <rect x="0" y="28" width="12" height="22" fill="#E8502C"/>
+      <rect x="18" y="18" width="12" height="32" fill="#E8502C"/>
+      <rect x="36" y="8" width="12" height="42" fill="#FF7043"/>
+      <rect x="54" y="22" width="12" height="28" fill="#E8502C"/>
+      <rect x="72" y="12" width="12" height="38" fill="#E8502C"/>
+      <rect x="196" y="14" width="12" height="36" fill="#E8502C"/>
+      <rect x="214" y="4" width="12" height="46" fill="#FF7043"/>
+      <rect x="232" y="20" width="12" height="30" fill="#E8502C"/>
+      <rect x="250" y="10" width="12" height="40" fill="#E8502C"/>
+    </g>
+
+    <!-- Header Spec Tick -->
+    <text x="26" y="34" font-family="'SF Mono', ui-monospace, Menlo, monospace" font-size="9.5" fill="#E8502C" letter-spacing="1.4">UNIT // TOKTAIL-CRAB-01</text>
+
+    <!-- ============ STRICT ARMORED RUST CRAB (TELEMETRY EDITION) ============ -->
+    <g transform="translate(56, 46)">
+      <!-- Rigid Articulated Steel Legs -->
+      <g fill="#8F2612" stroke="#080A0E" stroke-width="2.5" stroke-linejoin="miter">
+        <polygon points="48,108 14,122 6,148 18,150 26,130 52,118"/>
+        <polygon points="52,124 22,144 16,166 28,167 34,150 58,134"/>
+        <polygon points="162,108 196,122 204,148 192,150 184,130 158,118"/>
+        <polygon points="158,124 188,144 194,166 182,167 176,150 152,134"/>
+      </g>
+
+      <!-- Left & Right Serrated Heavy Pincers Holding Token Telemetry Strip -->
+      <g stroke="#080A0E" stroke-width="2.8" stroke-linejoin="miter">
+        <polygon points="52,78 24,62 12,30 28,20 34,42 46,34 42,14 60,24 64,56 72,72" fill="url(#tokCrab)"/>
+        <polygon points="158,78 186,62 198,30 182,20 176,42 164,34 168,14 150,24 146,56 138,72" fill="url(#tokCrab)"/>
+      </g>
+
+      <!-- Telemetry Data Bar Held Overhead Between Claws -->
+      <rect x="48" y="4" width="114" height="22" fill="#0B0E13" stroke="#E8502C" stroke-width="1.8"/>
+      <polyline points="56,20 72,18 82,10 96,17 110,8 124,15 138,11 154,19" fill="none" stroke="#FFAB40" stroke-width="2"/>
+
+      <!-- Sharp Angular Faceted Carapace -->
+      <polygon points="70,50 140,50 166,78 162,126 136,150 74,150 48,126 44,78" fill="url(#tokCrab)" stroke="#080A0E" stroke-width="3.2" stroke-linejoin="miter"/>
+      <!-- Armored Inner Facet Frame -->
+      <polygon points="80,60 130,60 150,82 146,118 126,136 84,136 64,118 60,82" fill="none" stroke="#FF8A65" stroke-width="1.4" opacity="0.65"/>
+      <line x1="105" y1="60" x2="105" y2="136" stroke="#080A0E" stroke-width="2.2" opacity="0.7"/>
+
+      <!-- Strict Narrow Tactical Visor Eyes -->
+      <rect x="70" y="78" width="28" height="10" fill="#080A0E"/>
+      <rect x="112" y="78" width="28" height="10" fill="#080A0E"/>
+      <rect x="74" y="81" width="20" height="4" fill="#FFAB40"/>
+      <rect x="116" y="81" width="20" height="4" fill="#FFAB40"/>
+
+      <!-- Strict Serial Stamp Plate on Chest -->
+      <rect x="74" y="102" width="62" height="22" fill="#0B0E13" stroke="#FF8A65" stroke-width="1.2"/>
+      <text x="105" y="117" text-anchor="middle" font-family="'SF Mono', monospace" font-size="10" font-weight="700" fill="#FFAB40">TOK/S</text>
+    </g>
+
+    <!-- ============ RIGHT TECHNICAL SPECIFICATION PANEL ============ -->
+    <g transform="translate(344, 28)">
+      <!-- Strict Square Badges -->
+      <rect x="0" y="0" width="96" height="22" fill="#CE422B" fill-opacity="0.25" stroke="#E8502C" stroke-width="1.4"/>
+      <text x="48" y="15" text-anchor="middle" font-family="'SF Mono', ui-monospace, monospace" font-size="10.5" font-weight="700" fill="#FF8A65">RUST CRAB</text>
+
+      <rect x="104" y="0" width="64" height="22" fill="#1F2937" stroke="#8B949E" stroke-width="1.2"/>
+      <text x="136" y="15" text-anchor="middle" font-family="'SF Mono', ui-monospace, monospace" font-size="10.5" font-weight="700" fill="#E6EDF3">v0.0.2</text>
+
+      <rect x="176" y="0" width="94" height="22" fill="#1F2937" stroke="#8B949E" stroke-width="1.2"/>
+      <text x="223" y="15" text-anchor="middle" font-family="'SF Mono', ui-monospace, monospace" font-size="10.5" fill="#C9D1D9">Apache-2.0</text>
+
+      <text x="510" y="15" text-anchor="end" font-family="'SF Mono', ui-monospace, monospace" font-size="10.5" fill="#FF8A65">playandprosper/toktail</text>
+
+      <!-- Strict Monospace Title -->
+      <text x="0" y="60" font-family="'SF Mono', ui-monospace, Menlo, Consolas, monospace" font-size="32" font-weight="800" fill="#FFFFFF" letter-spacing="0.5">TOKTAIL</text>
+      <text x="0" y="84" font-family="'SF Mono', ui-monospace, Menlo, monospace" font-size="11.5" fill="#C9D1D9">Deterministic local AI token counter &amp; proxy for up to 17 LM Studio</text>
+      <text x="0" y="102" font-family="'SF Mono', ui-monospace, Menlo, monospace" font-size="11.5" fill="#C9D1D9">hosts — exact CSV ledger, AES-256-GCM Merkle chains, S3 mirror.</text>
+
+      <!-- Strict Telemetry Spec Chips -->
+      <g transform="translate(0, 116)" font-family="'SF Mono', ui-monospace, monospace" font-size="10" font-weight="700">
+        <rect x="0" y="0" width="84" height="20" fill="#161B22" stroke="#E8502C" stroke-width="1"/><text x="42" y="14" text-anchor="middle" fill="#FF8A65">17 HOSTS</text>
+        <rect x="92" y="0" width="86" height="20" fill="#161B22" stroke="#484F58" stroke-width="1"/><text x="135" y="14" text-anchor="middle" fill="#E6EDF3">CSV → S3</text>
+        <rect x="186" y="0" width="102" height="20" fill="#161B22" stroke="#484F58" stroke-width="1"/><text x="237" y="14" text-anchor="middle" fill="#E6EDF3">AES-256-GCM</text>
+        <rect x="296" y="0" width="128" height="20" fill="#161B22" stroke="#FFAB40" stroke-width="1"/><text x="360" y="14" text-anchor="middle" fill="#FFAB40">MACOS CASK + CLI</text>
+      </g>
+
+      <!-- Two Strict Install Commands (macOS Cask + Headless CLI) -->
+      <rect x="0" y="146" width="510" height="28" fill="#080A0E" stroke="#E8502C" stroke-width="1.2"/>
+      <text x="12" y="164" font-family="'SF Mono', ui-monospace, Menlo, monospace" font-size="12" fill="#E8502C">$ <tspan fill="#F0F6FC">brew install --cask andreimerlescu/tap/toktail</tspan></text>
+
+      <rect x="0" y="180" width="510" height="28" fill="#080A0E" stroke="#484F58" stroke-width="1.2"/>
+      <text x="12" y="198" font-family="'SF Mono', ui-monospace, Menlo, monospace" font-size="12" fill="#8B949E">$ <tspan fill="#C9D1D9">brew install andreimerlescu/tap/toktail-cli</tspan>  <tspan fill="#6E7681"># headless</tspan></text>
+    </g>
+
+    <rect x="1" y="1" width="878" height="248" rx="5" fill="none" stroke="#E8502C" stroke-opacity="0.45" stroke-width="2"/>
+  </g>
+</svg>

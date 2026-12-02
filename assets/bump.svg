@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 240" width="880" height="240" role="img" aria-label="Bump — Whimsical Bouncing Go Gopher Semantic Version Bumper">
+  <defs>
+    <linearGradient id="bmpBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1E1442"/>
+      <stop offset="55%" stop-color="#311847"/>
+      <stop offset="100%" stop-color="#163A5F"/>
+    </linearGradient>
+    <linearGradient id="bmpGopher" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#72EFDD"/>
+      <stop offset="100%" stop-color="#00ADD8"/>
+    </linearGradient>
+    <clipPath id="bmpClip"><rect width="880" height="240" rx="22"/></clipPath>
+  </defs>
+
+  <g clip-path="url(#bmpClip)">
+    <rect width="880" height="240" fill="url(#bmpBg)"/>
+    <!-- Whimsical Confetti & Bounce Arcs -->
+    <circle cx="48" cy="60" r="5" fill="#FF99C8"/>
+    <circle cx="286" cy="48" r="4" fill="#FEDE5D"/>
+    <rect x="64" y="102" width="10" height="10" rx="2" fill="#72EFDD" transform="rotate(24 69 107)"/>
+    <rect x="266" y="104" width="10" height="10" rx="2" fill="#A78BFA" transform="rotate(-18 271 109)"/>
+    <path d="M 240 62 L 243 69 L 250 72 L 243 75 L 240 82 L 237 75 L 230 72 L 237 69 Z" fill="#FEDE5D"/>
+
+    <!-- Bumped Upward Version Tag Above Gopher -->
+    <g transform="translate(80, 14)">
+      <rect x="0" y="0" width="174" height="30" rx="15" fill="#0F172A" stroke="#FEDE5D" stroke-width="2.2"/>
+      <text x="87" y="20" text-anchor="middle" font-family="'SF Mono', monospace" font-size="13" font-weight="800" fill="#94A3B8">v1.0.7 <tspan fill="#FEDE5D">→</tspan> <tspan fill="#72EFDD">v1.1.0</tspan></text>
+    </g>
+
+    <!-- Bouncy Spring Coil Underneath -->
+    <path d="M 116 218 L 218 218 M 136 216 Q 167 204 198 210 Q 167 196 136 202 Q 167 188 198 194" fill="none" stroke="#FF99C8" stroke-width="4.5" stroke-linecap="round"/>
+
+    <!-- Whimsical Bouncing Gopher -->
+    <g transform="translate(102, 54)">
+      <!-- Motion Speed Lines -->
+      <line x1="12" y1="124" x2="12" y2="146" stroke="#72EFDD" stroke-width="3" stroke-linecap="round" opacity="0.6"/>
+      <line x1="126" y1="124" x2="126" y2="146" stroke="#72EFDD" stroke-width="3" stroke-linecap="round" opacity="0.6"/>
+      <!-- Ears -->
+      <circle cx="34" cy="30" r="13" fill="#00ADD8" stroke="#120B2B" stroke-width="3"/>
+      <circle cx="106" cy="30" r="13" fill="#00ADD8" stroke="#120B2B" stroke-width="3"/>
+      <!-- Body (mid-leap!) -->
+      <path d="M 28 128 C 22 70 30 22 70 22 C 110 22 118 70 112 128 C 108 144 94 150 70 150 C 46 150 32 144 28 128 Z" fill="url(#bmpGopher)" stroke="#120B2B" stroke-width="3.5"/>
+      <!-- Raised Joyful Arms -->
+      <ellipse cx="20" cy="78" rx="11" ry="18" transform="rotate(-38 20 78)" fill="#F4D3B3" stroke="#120B2B" stroke-width="2.5"/>
+      <ellipse cx="120" cy="78" rx="11" ry="18" transform="rotate(38 120 78)" fill="#F4D3B3" stroke="#120B2B" stroke-width="2.5"/>
+      <!-- Big Joyful Eyes Looking Up at Version Pill -->
+      <circle cx="52" cy="60" r="16" fill="#FFFFFF" stroke="#120B2B" stroke-width="2.8"/>
+      <circle cx="88" cy="60" r="16" fill="#FFFFFF" stroke="#120B2B" stroke-width="2.8"/>
+      <circle cx="54" cy="54" r="6.5" fill="#120B2B"/>
+      <circle cx="86" cy="54" r="6.5" fill="#120B2B"/>
+      <circle cx="56" cy="51" r="2.2" fill="#FFFFFF"/>
+      <circle cx="88" cy="51" r="2.2" fill="#FFFFFF"/>
+      <!-- Rosy Cheeks -->
+      <ellipse cx="35" cy="76" rx="6.5" ry="4" fill="#FF99C8" opacity="0.7"/>
+      <ellipse cx="105" cy="76" rx="6.5" ry="4" fill="#FF99C8" opacity="0.7"/>
+      <!-- Snout + Buck Teeth -->
+      <ellipse cx="70" cy="82" rx="16" ry="10.5" fill="#F4D3B3" stroke="#120B2B" stroke-width="2.5"/>
+      <ellipse cx="70" cy="77" rx="7" ry="4.5" fill="#120B2B"/>
+      <rect x="61" y="90" width="8.5" height="11" rx="2.5" fill="#FFF" stroke="#120B2B" stroke-width="2.2"/>
+      <rect x="71" y="90" width="8.5" height="11" rx="2.5" fill="#FFF" stroke="#120B2B" stroke-width="2.2"/>
+      <!-- Little Upward Arrow Badge on Belly -->
+      <polygon points="70,112 82,126 75,126 75,138 65,138 65,126 58,126" fill="#FEDE5D" stroke="#120B2B" stroke-width="2"/>
+    </g>
+
+    <!-- ============ RIGHT CONTENT PANEL ============ -->
+    <g transform="translate(340, 34)">
+      <rect x="0" y="0" width="92" height="24" rx="12" fill="#00ADD8" fill-opacity="0.25" stroke="#72EFDD" stroke-width="1.2"/>
+      <text x="46" y="16" text-anchor="middle" font-family="'SF Mono', ui-monospace, monospace" font-size="11" font-weight="700" fill="#72EFDD">GO GOPHER</text>
+
+      <rect x="102" y="0" width="66" height="24" rx="12" fill="#FF99C8" fill-opacity="0.22" stroke="#FF99C8" stroke-width="1.2"/>
+      <text x="135" y="16" text-anchor="middle" font-family="'SF Mono', ui-monospace, monospace" font-size="11" font-weight="700" fill="#FFB8D9">v1.1.0</text>
+
+      <rect x="178" y="0" width="96" height="24" rx="12" fill="#FFFFFF" fill-opacity="0.08" stroke="#FFFFFF" stroke-opacity="0.2"/>
+      <text x="226" y="16" text-anchor="middle" font-family="'SF Mono', ui-monospace, monospace" font-size="10.5" fill="#CBD5E1">Apache-2.0</text>
+
+      <text x="514" y="16" text-anchor="end" font-family="'SF Mono', ui-monospace, monospace" font-size="10.5" fill="#94A3B8">andreimerlescu/bump</text>
+
+      <text x="0" y="64" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="34" font-weight="800" fill="#FFFFFF" letter-spacing="-0.5">bump</text>
+      <text x="0" y="92" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13" fill="#CBD5E1">Intelligent semantic version bumper for CI/CD pipelines with JSON output,</text>
+      <text x="0" y="111" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13" fill="#CBD5E1">pre-release priority (alpha, beta, rc, preview), and multi-format support.</text>
+
+      <g transform="translate(0, 128)" font-family="'SF Mono', ui-monospace, monospace" font-size="10.5" font-weight="600">
+        <rect x="0" y="0" width="74" height="22" rx="6" fill="#72EFDD" fill-opacity="0.18"/><text x="37" y="15" text-anchor="middle" fill="#72EFDD">VERSION</text>
+        <rect x="82" y="0" width="66" height="22" rx="6" fill="#FF99C8" fill-opacity="0.18"/><text x="115" y="15" text-anchor="middle" fill="#FFB8D9">go.mod</text>
+        <rect x="156" y="0" width="104" height="22" rx="6" fill="#FEDE5D" fill-opacity="0.18"/><text x="208" y="15" text-anchor="middle" fill="#FEDE5D">package.json</text>
+        <rect x="268" y="0" width="88" height="22" rx="6" fill="#A78BFA" fill-opacity="0.18"/><text x="312" y="15" text-anchor="middle" fill="#DDD6FE">Chart.yaml</text>
+        <rect x="364" y="0" width="88" height="22" rx="6" fill="#72EFDD" fill-opacity="0.18"/><text x="408" y="15" text-anchor="middle" fill="#72EFDD">Dockerfile</text>
+      </g>
+
+      <rect x="0" y="162" width="514" height="34" rx="9" fill="#0E091E" stroke="#FF99C8" stroke-opacity="0.45" stroke-width="1.2"/>
+      <text x="14" y="184" font-family="'SF Mono', ui-monospace, Menlo, monospace" font-size="13" fill="#FF99C8">$ <tspan fill="#F8FAFC">brew install andreimerlescu/tap/bump</tspan></text>
+    </g>
+
+    <rect x="1" y="1" width="878" height="238" rx="21" fill="none" stroke="#FF99C8" stroke-opacity="0.32" stroke-width="2"/>
+  </g>
+</svg>
